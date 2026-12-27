@@ -1,0 +1,7 @@
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #111; color: white; text-align: center; }
+nav { position: sticky; top: 0; background: #b00; padding: 15px; }
+nav a { color: white; margin: 10px; }
+section { padding: 40px 20px; min-height: 80vh; }
+img { max-width: 100%; }
+body.light { background: white; color: black; }
